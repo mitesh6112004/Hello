@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#Container {
+    height: 100vh;
+    background-color: chartreuse;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: blueviolet;
+}
+
+.box2{
+    position: relative;
+    top:200px;
+}
+
+.box3{
+    position: absolute;
+    left: 20px;
+}
+
+.box4{
+    position: fixed;
+    top: 0;
+    background-color: aqua;
+    transition:  0.9s ease;
+    overflow:auto;
+    overflow-y: scroll;
+}
+
+/* .box4:hover{
+    background-color: blue;
+    transform: scale(1.1) translateX(80px);
+    } */
+/* .box5{
+    position: sticky;
+    top: 200px;
+    left: 800px;
+} */
